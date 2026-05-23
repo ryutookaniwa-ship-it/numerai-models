@@ -1,0 +1,23 @@
+# Data (large, download from Numerai API)
+input/
+output/
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# IDE
+.cursor/
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
